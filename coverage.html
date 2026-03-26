@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Radio Index</title>
+  <meta
+    name="description"
+    content="Browse country and year coverage for World Radio."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geo:ital@0;1&family=Pixelify+Sans:wght@400..700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="coverage-body">
+  <main class="coverage-main">
+    <header class="coverage-header">
+      <a class="radio-link coverage-back" href="index.html">Back to Radio</a>
+      <h1 class="coverage-title">Index</h1>
+      <p class="coverage-copy" id="coverage-summary">Loading coverage…</p>
+    </header>
+
+    <section class="coverage-legend" aria-label="Heatmap legend">
+      <span class="coverage-legend-label">Entries</span>
+      <div class="coverage-legend-scale">
+        <span class="coverage-cell coverage-cell-empty"></span>
+        <span class="coverage-cell coverage-cell-low"></span>
+        <span class="coverage-cell coverage-cell-mid"></span>
+        <span class="coverage-cell coverage-cell-high"></span>
+        <span class="coverage-cell coverage-cell-max"></span>
+      </div>
+      <span class="coverage-legend-range">0 to 50+</span>
+    </section>
+
+    <section class="coverage-table-shell" aria-label="Country-year coverage heatmap">
+      <div class="coverage-table" id="coverage-table"></div>
+    </section>
+
+    <section class="coverage-sources" aria-label="Sources">
+      <h2 class="coverage-sources-title">Sources</h2>
+      <ul class="coverage-sources-list" id="coverage-sources"></ul>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="supplemental-data.js"></script>
+  <script src="coverage.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Radio</title>
+  <meta
+    name="description"
+    content="Listen to top chart hits from random years and countries around the world."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geo:ital@0;1&family=Pixelify+Sans:wght@400..700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="main">
+    <section
+      class="rank-strip-shell"
+      aria-label="How the current song charted across countries"
+    >
+      <div class="rank-strip-card" id="current-song-rank-strip"></div>
+    </section>
+
+    <section class="radio-shell" aria-label="World Radio station">
+      <div class="radio-stage">
+        <img
+          class="radio-image"
+          src="radio.png"
+          alt="Radio"
+          width="600"
+          height="600"
+        >
+
+        <div class="radio-controls">
+          <button class="btn-primary radio-btn" id="play-toggle">Play</button>
+          <button class="btn-ghost radio-btn" id="new-station-btn">New Station</button>
+        </div>
+
+        <div class="radio-stage-links">
+          <a class="radio-link" href="coverage.html">Index</a>
+        </div>
+
+        <div class="station-source" id="station-source"></div>
+
+        <p class="station-status" id="station-status">Selecting a station…</p>
+      </div>
+
+      <aside class="station-panel">
+        <div class="station-heading">
+          <div class="station-heading-text">
+            <h1 class="station-country" id="station-country">Country</h1>
+            <div class="station-year" id="station-year">Year</div>
+          </div>
+        </div>
+
+        <section class="current-track-card" aria-live="polite">
+          <div class="current-track-main">
+            <div class="current-track-title" id="current-song-title">Song title</div>
+            <div class="current-track-meta" id="current-song-meta">Artist</div>
+            <a
+              class="current-track-link"
+              id="current-song-link"
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open on YouTube ↗</a>
+          </div>
+        </section>
+
+        <section class="playlist-section" aria-label="Songs">
+          <div class="sort-controls" role="group" aria-label="Song ranking">
+            <button class="sort-btn" id="sort-chart-btn" type="button">Chart</button>
+            <button class="sort-btn active" id="sort-distinct-btn" type="button">Distinct</button>
+          </div>
+          <ul class="songs-list" id="songs-list" role="list"></ul>
+        </section>
+      </aside>
+    </section>
+
+    <div id="youtube-player" aria-hidden="true"></div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="supplemental-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
